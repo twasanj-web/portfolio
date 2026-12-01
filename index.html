@@ -1,314 +1,533 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wasan Althagafi | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <link rel="stylesheet" href="style.css" />
+  <title>Portfolio | Wasan Althagafi</title>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 
 <body>
-  <div class="cursor-glow"></div>
 
-  <nav class="navbar">
-    <a href="index.html" class="logo">WASAN</a>
+  <!-- NAVIGATION -->
 
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+  <nav class="navbar" aria-label="Main navigation">
+
+    <div class="wrap nav-inner">
+
+      <a class="logo" href="index.html">
+        wasan<span class="accent">.</span>
+      </a>
+
+      <button class="menu-toggle"
+              aria-expanded="false"
+              aria-controls="navigation">
+        Menu
+      </button>
+
+      <div class="nav-links" id="navigation">
+        <a href="#projects">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
     </div>
+
   </nav>
 
-  <header class="hero">
-    <p class="eyebrow">IT GRADUATE · IOS DEVELOPER · GAMEPLAY PROGRAMMER</p>
 
-   <h1>
-  Building mobile apps<br />
-  and Unity games.
-</h1>
+  <main class="wrap">
 
-   <p class="hero-text">
-  I'm Wasan Althagafi, an Information Technology graduate specializing in
-  Networks Administration and Security, passionate about building iOS
-  applications and Unity games that deliver engaging user experiences.
-</p>
+    <!-- HERO SECTION -->
 
- <div class="hero-buttons">
-  <a href="#projects" class="btn primary magnetic">View Projects</a>
+    <header class="hero">
 
-  <a href="assets/CV-Wasan-Althagafi.pdf"
-     class="btn secondary magnetic"
-     target="_blank">
-    Download CV
-  </a>
-</div>
+      <div>
 
-  <section id="projects" class="section">
-    <div class="section-head">
-      <p class="eyebrow">FEATURED PROJECTS</p>
-      <h2>Selected Work</h2>
-      <span>01</span>
-    </div>
+        <p class="eyebrow">
+          Hello, I'm Wasan Althagafi ✳
+        </p>
 
-    <div class="projects-grid">
-      <a href="budgie.html" class="project-card tilt-card">
-       <img src="assets/budgie-cover.png" alt="BUDGIE Cover" />
+        <h1>
+          I build apps.<br>
+          <span class="accent">I create games.</span>
+        </h1>
 
-        <div class="project-info">
-          <div class="project-title-row">
-            <img src="assets/budgie-icon.png" alt="Budgie Icon" class="app-icon" />
-            <div>
-              <p class="project-type">IOS APP</p>
-              <h3>BUDGIE</h3>
-            </div>
+        <p class="hero-text">
+          iOS developer and game programmer turning ideas
+          into digital experiences through code,
+          creativity and play.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a class="btn primary" href="#projects">
+            Explore my work ↗
+          </a>
+
+          <a class="btn"
+             href="assets/CV-Wasan-Althagafi.pdf"
+             target="_blank"
+             rel="noopener noreferrer">
+            Résumé ↗
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+
+        <div class="code-art">
+          &lt;create&gt;<br>
+          &nbsp; imagine();<br>
+          &nbsp; build();<br>
+          &nbsp; play();<br>
+          &lt;/create&gt;
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="section" id="projects">
+
+      <div class="section-head">
+
+        <div>
+          <p class="eyebrow">01 / Portfolio</p>
+          <h2>Selected work.</h2>
+        </div>
+
+        <div class="filters" aria-label="Filter projects">
+
+          <button class="filter"
+                  data-filter="all"
+                  aria-pressed="true">
+            All
+          </button>
+
+          <button class="filter"
+                  data-filter="apps"
+                  aria-pressed="false">
+            Apps
+          </button>
+
+          <button class="filter"
+                  data-filter="games"
+                  aria-pressed="false">
+            Games
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="projects-grid">
+
+
+        <!-- PROJECT 01 - BUDGIE -->
+
+        <a href="budgie.html"
+           class="project-card"
+           data-category="apps">
+
+          <div class="cover">
+            <img src="assets/budgie-cover.png"
+                 alt="BUDGIE project preview"
+                 loading="lazy">
           </div>
 
-          <p>
-            Money tracking app that helps users manage budgets, automate payment
-            tracking, and understand spending habits.
-          </p>
+          <div class="project-info">
+
+            <div class="project-title-row">
+
+              <img class="app-icon"
+                   src="assets/budgie-icon.png"
+                   alt=""
+                   loading="lazy">
+
+              <div>
+                <p class="project-type">iOS App</p>
+                <h3>BUDGIE</h3>
+              </div>
+
+            </div>
+
+            <p>
+              Money tracking, budget management
+              and automated payment tracking.
+            </p>
+
+            <div class="tags">
+              <span>SwiftUI</span>
+              <span>SwiftData</span>
+              <span>WidgetKit</span>
+              <span>Apple Shortcuts</span>
+            </div>
+
+            <span class="view-link">
+              View project ↗
+            </span>
+
+          </div>
+
+        </a>
+
+
+        <!-- PROJECT 02 - WATER & ICE -->
+
+        <a href="waterice.html"
+           class="project-card"
+           data-category="games">
+
+          <div class="cover">
+            <img src="assets/waterice-cover.jpg"
+                 alt="Water &amp; Ice project preview"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+
+            <div class="project-title-row">
+
+              <img class="app-icon"
+                   src="assets/waterice-icon.png"
+                   alt=""
+                   loading="lazy">
+
+              <div>
+                <p class="project-type">Unity Game</p>
+                <h3>Water &amp; Ice</h3>
+              </div>
+
+            </div>
+
+            <p>
+              Online multiplayer mobile game inspired
+              by the traditional Saudi game موية وثلج.
+            </p>
+
+            <div class="tags">
+              <span>Unity</span>
+              <span>C#</span>
+              <span>Netcode</span>
+              <span>Relay</span>
+              <span>Lobby</span>
+            </div>
+
+            <span class="view-link">
+              View project ↗
+            </span>
+
+          </div>
+
+        </a>
+
+
+        <!-- PROJECT 03 - TASK MONSTER -->
+
+        <a href="taskmonster.html"
+           class="project-card"
+           data-category="apps">
+
+          <div class="cover">
+            <img src="assets/taskmonster-cover.png"
+                 alt="Task Monster project preview"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+
+            <div class="project-title-row">
+
+              <img class="app-icon"
+                   src="assets/taskmonster-icon.png"
+                   alt=""
+                   loading="lazy">
+
+              <div>
+                <p class="project-type">iOS App</p>
+                <h3>Task Monster</h3>
+              </div>
+
+            </div>
+
+            <p>
+              Gamified task management with priorities
+              and a growing stack of books.
+            </p>
+
+            <div class="tags">
+              <span>SwiftUI</span>
+              <span>SwiftData</span>
+              <span>Gamification</span>
+            </div>
+
+            <span class="view-link">
+              View project ↗
+            </span>
+
+          </div>
+
+        </a>
+
+
+        <!-- PROJECT 04 - FRUIT FLIP MERGE -->
+
+        <a href="fruitflipmerge.html"
+           class="project-card"
+           data-category="games">
+
+          <div class="cover">
+            <img src="assets/fruitflip-cover.png"
+                 alt="Fruit Flip Merge project preview"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+
+            <div class="project-title-row">
+
+              <img class="app-icon"
+                   src="assets/fruitflip-cover.png"
+                   alt=""
+                   loading="lazy">
+
+              <div>
+                <p class="project-type">Unity Game</p>
+                <h3>Fruit Flip Merge</h3>
+              </div>
+
+            </div>
+
+            <p>
+              A physics-based fruit merge game with
+              a unique one-time Flip mechanic.
+            </p>
+
+            <div class="tags">
+              <span>Unity</span>
+              <span>C#</span>
+              <span>2D Physics</span>
+              <span>Gameplay</span>
+            </div>
+
+            <span class="view-link">
+              View project ↗
+            </span>
+
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="section" id="skills">
+
+      <div class="section-head">
+
+        <div>
+          <p class="eyebrow">02 / Toolbox</p>
+          <h2>What I work with.</h2>
+        </div>
+
+      </div>
+
+      <div class="skills-grid">
+
+
+        <article class="panel">
+
+          <h3>iOS Development</h3>
 
           <div class="tags">
+            <span>Swift</span>
             <span>SwiftUI</span>
             <span>SwiftData</span>
             <span>WidgetKit</span>
+            <span>App Intents</span>
             <span>Apple Shortcuts</span>
           </div>
 
-          <p class="view-link">View Project →</p>
-        </div>
-      </a>
+        </article>
 
-   <a href="waterice.html" class="project-card tilt-card">
 
-    <img
-    src="assets/waterice-cover.jpg"
-    alt="Water & Ice Cover" />
+        <article class="panel">
 
-    <div class="project-info">
+          <h3>Game Development</h3>
 
-        <div class="project-title-row">
-
-            <img
-            src="assets/waterice-icon.png"
-            alt="Water & Ice Icon"
-            class="app-icon" />
-
-            <div>
-
-                <p class="project-type">
-                    UNITY GAME
-                </p>
-
-                <h3>
-                    Water & Ice
-                </h3>
-
-            </div>
-
-        </div>
-
-        <p>
-
-            Online multiplayer mobile game inspired by traditional Saudi games,
-            built with Unity Netcode, Relay Services,
-            and Lobby Services.
-
-        </p>
-
-        <div class="tags">
-
+          <div class="tags">
             <span>Unity</span>
             <span>C#</span>
             <span>Netcode</span>
             <span>Relay</span>
             <span>Lobby</span>
+            <span>2D Physics</span>
+          </div>
+
+        </article>
+
+
+        <article class="panel">
+
+          <h3>Programming &amp; Backend</h3>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>Firebase</span>
+            <span>FastAPI</span>
+          </div>
+
+        </article>
+
+
+        <article class="panel">
+
+          <h3>Design &amp; Tools</h3>
+
+          <div class="tags">
+            <span>Figma</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>UI/UX</span>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about" id="about">
+
+      <div>
+
+        <p class="eyebrow">
+          03 / About me
+        </p>
+
+        <h2>
+          Developer.<br>
+          Creator.<br>
+          <span class="accent">Curious mind.</span>
+        </h2>
+
+      </div>
+
+      <p>
+        I'm Wasan Althagafi, an Information Technology
+        graduate from King Abdulaziz University and
+        an Apple Developer Academy graduate.
+
+        I enjoy building iOS applications and interactive
+        Unity games, combining programming with
+        thoughtful user experiences.
+      </p>
+
+    </section>
+
+
+    <!-- LEARNING JOURNEY -->
+
+    <section class="section">
+
+      <p class="eyebrow">
+        04 / Learning journey
+      </p>
+
+      <div class="timeline">
+
+        <article class="panel">
+
+          <h3>Apple Developer Academy</h3>
+
+          <p>
+            Swift app development, UI/UX
+            and project-based learning.
+          </p>
+
+        </article>
+
+        <article class="panel">
+
+          <h3>Tuwaiq Game Development</h3>
+
+          <p>
+            Unity game development
+            and hands-on projects.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <footer class="footer" id="contact">
+
+      <div class="footer-box">
+
+        <p class="eyebrow">
+          05 / Contact
+        </p>
+
+        <h2>
+          Let's create something.
+        </h2>
+
+        <div class="footer-links">
+
+          <a class="btn primary"
+             href="mailto:twasanj@gmail.com">
+            Email ↗
+          </a>
+
+          <a class="btn"
+             href="https://www.linkedin.com/in/wasan-althagafi"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+          <a class="btn"
+             href="https://github.com/twasanj-web"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub ↗
+          </a>
 
         </div>
 
-             <p class="view-link">
-            View Project →
-        </p>
-
-    </div>
-</a>
-
-<a href="taskmonster.html" class="project-card tilt-card">
-
-  <img
-    src="assets/taskmonster-cover.png"
-    alt="Task Monster Cover" />
-
-
-
-
-  <div class="project-info">
-
-    <div class="project-title-row">
-
-      <img
-        src="assets/taskmonster-icon.png"
-        alt="Task Monster Icon"
-        class="app-icon" />
-
-      <div>
-        <p class="project-type">IOS APP</p>
-        <h3>Task Monster</h3>
       </div>
 
-    </div>
+    </footer>
 
-    <p>
-      A gamified task management app where users create tasks, assign priorities,
-      and grow a stack of books as they complete more goals.
-    </p>
+  </main>
 
-    <div class="tags">
-      <span>SwiftUI</span>
-      <span>SwiftData</span>
-      <span>Gamification</span>
-      <span>Productivity</span>
-    </div>
-
-    <p class="view-link">
-      View Project →
-    </p>
-
-  </div>
-
-</a>
-
-<a href="fruitflipmerge.html" class="project-card tilt-card">
-
-  <img
-    src="assets/fruitflip-cover.png"
-    alt="Fruit Flip Merge Cover" />
-
-  <div class="project-info">
-
-    <div class="project-title-row">
-
-      <div>
-        <p class="project-type">UNITY GAME</p>
-        <h3>Fruit Flip Merge</h3>
-      </div>
-
-    </div>
-
-    <p>
-      A casual merge game developed with Unity, featuring a unique one-time
-      Flip mechanic that allows players to reverse the positions of all fruits
-      during gameplay.
-    </p>
-
-    <div class="tags">
-      <span>Unity</span>
-      <span>C#</span>
-      <span>2D Game</span>
-      <span>Physics</span>
-      <span>Gameplay</span>
-    </div>
-
-    <p class="view-link">
-      View Project →
-    </p>
-
-  </div>
-
-</a>
-</div>
-</section>
-
-
-<!-- بعدها يبدأ قسم المهارات -->
-
-
-
-  <section id="skills" class="section">
-    <div class="section-head">
-      <p class="eyebrow">TECH STACK</p>
-      <h2>Skills</h2>
-      <span>02</span>
-    </div>
-
-    <div class="skills-grid">
-      <span>Swift</span>
-      <span>SwiftUI</span>
-      <span>Unity</span>
-      <span>C#</span>
-      <span>Python</span>
-      <span>Java</span>
-      <span>SQL</span>
-      <span>Firebase</span>
-      <span>FastAPI</span>
-      <span>Networking</span>
-      <span>Cybersecurity</span>
-      <span>GitHub</span>
-    </div>
-  </section>
-
-  <section id="about" class="section about">
-    <div>
-      <p class="eyebrow">ABOUT ME</p>
-      <h2>Wasan Jayid Althagafi</h2>
-    </div>
-
-    <p>
-      Information Technology graduate from King Abdulaziz University with a
-      specialization in Networks Administration and Security. I enjoy building
-      mobile applications, multiplayer gameplay systems, and technology
-      solutions that create meaningful user experiences.
-    </p>
-  </section>
-
-  <section class="section">
-    <div class="section-head">
-      <p class="eyebrow">CERTIFICATIONS</p>
-      <h2>Learning Journey</h2>
-      <span>03</span>
-    </div>
-
-    <div class="timeline">
-      <div>
-        <h3>Apple Developer Academy</h3>
-        <p>Swift App Development, UI/UX, and project-based learning.</p>
-      </div>
-
-      <div>
-        <h3>KAUST Cybersecurity Program</h3>
-        <p>Cybersecurity training program, February 2025.</p>
-      </div>
-
-      <div>
-        <h3>Tuwaiq Game Development</h3>
-        <p>Unity game development fundamentals and hands-on projects.</p>
-      </div>
-
-      <div>
-        <h3>Cybersecurity Academy</h3>
-        <p>Cybersecurity fundamentals course.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contact" class="footer">
-    <p class="eyebrow">CONTACT</p>
-    <h2>Let’s build something meaningful.</h2>
-
-    <div class="footer-links">
-      <a href="mailto:twasanj@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/wasan-althagafi" target="_blank">LinkedIn</a>
-      <a href="https://github.com/twasanj-web" target="_blank">GitHub</a>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
 </body>
+
 </html>

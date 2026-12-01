@@ -1,306 +1,484 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BUDGIE | Wasan Portfolio</title>
 
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>BUDGIE | Wasan Althagafi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="app.js" defer></script>
+
 </head>
 
 <body>
 
-  <div class="cursor-glow"></div>
+
+  <!-- ==============================
+       NAVIGATION
+  ================================= -->
 
   <nav class="navbar">
-    <a href="index.html" class="logo">← BACK</a>
+
+    <div class="wrap nav-inner">
+
+      <a class="logo" href="index.html">
+        wasan<span class="accent">.</span>
+      </a>
+
+      <a class="text-link" href="index.html#projects">
+        ← Back to work
+      </a>
+
+    </div>
+
   </nav>
 
-  <header class="project-hero">
 
-    <img src="assets/budgie-icon.png"
-         alt="Budgie Icon"
-         class="big-icon" />
+  <main class="wrap">
 
-    <p class="eyebrow">
-      IOS APP · MONEY TRACKING
-    </p>
 
-    <h1>BUDGIE</h1>
+    <!-- ==============================
+         PROJECT HERO
+    ================================= -->
 
-    <p>
-      A personal finance iOS application designed to help users manage budgets,
-      automate transaction tracking, and understand spending habits through
-      insights and widgets.
-    </p>
+    <header class="project-hero">
 
-    <div class="hero-buttons">
+      <p class="eyebrow">
+        01 / iOS Application
+      </p>
 
-      <a
-      class="btn primary magnetic"
-      href="https://apps.apple.com/sa/app/budgie-money-tracking-app/id6773916915"
-      target="_blank">
+      <div class="project-title">
 
-      App Store
+        <img
+          class="project-app-icon"
+          src="assets/budgie-icon.png"
+          alt="BUDGIE app icon">
 
-      </a>
+        <h1>BUDGIE<span class="accent">.</span></h1>
 
-      <a
-      class="btn secondary magnetic"
-      href="https://github.com/AbeerOsman/BUDGIE-Budget-Tracker-App"
-      target="_blank">
+      </div>
 
-      GitHub
+      <p class="lead">
+        A personal finance application designed to make
+        money tracking, budgeting and expense management
+        simpler through smart automation.
+      </p>
 
-      </a>
+      <div class="tags">
+
+        <span>iOS</span>
+        <span>SwiftUI</span>
+        <span>SwiftData</span>
+        <span>WidgetKit</span>
+        <span>Apple Shortcuts</span>
+
+      </div>
+
+      <div class="hero-buttons">
+
+        <a
+          class="btn primary"
+          href="https://apps.apple.com/sa/app/budgie-money-tracking-app/id6773916915"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          App Store ↗
+
+        </a>
+
+        <a
+          class="btn"
+          href="https://github.com/AbeerOsman/BUDGIE-Budget-Tracker-App"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          GitHub ↗
+
+        </a>
+
+      </div>
+
+    </header>
+
+
+    <!-- ==============================
+         PROJECT COVER
+    ================================= -->
+
+    <div class="detail-image">
+
+      <img
+        src="assets/budgie-cover.png"
+        alt="BUDGIE application overview">
 
     </div>
 
-  </header>
 
+    <!-- ==============================
+         PROJECT OVERVIEW
+    ================================= -->
 
-  <!-- FEATURE 1 -->
+    <section class="section about">
 
-  <section class="project-detail">
+      <div>
 
-    <img
-    src="assets/budgie1.png"
-    alt="Budget Categories" />
+        <p class="eyebrow">
+          01 / Overview
+        </p>
 
-    <div>
+        <h2>
+          Make money<br>
+          <span class="accent">make sense.</span>
+        </h2>
 
-      <p class="eyebrow">
-        FEATURE 01
-      </p>
-
-      <h2>
-        Categorize Your Budget
-      </h2>
+      </div>
 
       <p>
+        BUDGIE helps users take control of their finances
+        by organizing expenses, creating personalized
+        budgets and understanding spending habits.
 
-        Users can create spending and fixed categories,
-        allocate budgets and visually track progress
-        for each category.
-
+        The application combines financial management
+        with automation to reduce manual expense tracking
+        and make everyday budgeting easier.
       </p>
 
-      <ul>
+    </section>
 
-        <li>Unlimited categories</li>
 
-        <li>Budget allocation</li>
+    <!-- ==============================
+         KEY FEATURES
+    ================================= -->
 
-        <li>Progress tracking</li>
+    <section class="section">
 
-        <li>Category-based spending</li>
+      <div class="section-head">
 
-      </ul>
+        <div>
 
-    </div>
+          <p class="eyebrow">
+            02 / Features
+          </p>
 
-  </section>
+          <h2>Inside the app.</h2>
 
+        </div>
 
-  <!-- FEATURE 2 -->
+      </div>
 
-  <section class="project-detail reverse">
 
-    <img
-    src="assets/budgie2.png"
-    alt="Automated Payment Tracking" />
+      <!-- FEATURE 01 -->
 
-    <div>
+      <article class="project-detail">
 
-      <p class="eyebrow">
-        FEATURE 02
-      </p>
+        <div class="detail-image">
 
-      <h2>
-        Automated Payment Tracking
-      </h2>
+          <img
+            src="assets/budgie1.png"
+            alt="BUDGIE budget management screen"
+            loading="lazy">
 
-      <p>
+        </div>
 
-        BUDGIE uses Apple Shortcuts integration to help
-        import transactions from SMS messages and organize
-        uncategorized payments.
+        <div>
 
-      </p>
+          <p class="eyebrow">
+            Feature 01
+          </p>
 
-      <ul>
+          <h2>Personalized budgeting.</h2>
 
-        <li>SMS import automation</li>
+          <p>
+            Create customized budgets and organize
+            expenses into categories to stay aware
+            of your financial activity.
+          </p>
 
-        <li>Merchant recognition</li>
+          <ul>
 
-        <li>Custom categorization</li>
+            <li>Custom budget categories</li>
 
-        <li>Payment notifications</li>
+            <li>Flexible budget allocation</li>
 
-      </ul>
+            <li>Visual spending progress</li>
 
-    </div>
+            <li>Category-based expense tracking</li>
 
-  </section>
+          </ul>
 
+        </div>
 
-  <!-- FEATURE 3 -->
+      </article>
 
-  <section class="project-detail">
 
-    <img
-    src="assets/budgie3.png"
-    alt="Performance Insights" />
+      <!-- FEATURE 02 -->
 
-    <div>
+      <article class="project-detail reverse">
 
-      <p class="eyebrow">
-        FEATURE 03
-      </p>
+        <div class="detail-image">
 
-      <h2>
-        Performance Insights
-      </h2>
+          <img
+            src="assets/budgie2.png"
+            alt="Automated payment tracking feature"
+            loading="lazy">
 
-      <p>
+        </div>
 
-        Users can view spending performance by day,
-        week or month to better understand their
-        financial habits.
+        <div>
 
-      </p>
+          <p class="eyebrow">
+            Feature 02
+          </p>
 
-      <ul>
+          <h2>Smart automation.</h2>
 
-        <li>Daily insights</li>
+          <p>
+            Reduce manual expense entry using Apple
+            Shortcuts to process payment messages
+            and organize transaction information.
+          </p>
 
-        <li>Weekly reports</li>
+          <ul>
 
-        <li>Monthly analytics</li>
+            <li>Apple Shortcuts integration</li>
 
-        <li>Spending charts</li>
+            <li>SMS-based transaction importing</li>
 
-      </ul>
+            <li>Merchant recognition</li>
 
-    </div>
+            <li>Automatic expense categorization</li>
 
-  </section>
+            <li>Transaction notifications</li>
 
+          </ul>
 
-  <!-- FEATURE 4 -->
+        </div>
 
-  <section class="project-detail reverse">
+      </article>
 
-    <img
-    src="assets/budgie4.png"
-    alt="Budgie Widget" />
 
-    <div>
+      <!-- FEATURE 03 -->
 
-      <p class="eyebrow">
-        FEATURE 04
-      </p>
+      <article class="project-detail">
 
-      <h2>
-        Widget Experience
-      </h2>
+        <div class="detail-image">
 
-      <p>
+          <img
+            src="assets/budgie3.png"
+            alt="Financial performance and spending insights"
+            loading="lazy">
 
-        BUDGIE provides lock screen widget options
-        that allow users to quickly view their
-        spending information.
+        </div>
 
-      </p>
+        <div>
 
-      <ul>
+          <p class="eyebrow">
+            Feature 03
+          </p>
 
-        <li>Lock screen widgets</li>
+          <h2>Understand your spending.</h2>
 
-        <li>Two widget looks</li>
+          <p>
+            Explore financial activity through visual
+            insights that help users understand
+            their spending habits over time.
+          </p>
 
-        <li>Quick financial overview</li>
+          <ul>
 
-        <li>Personalized experience</li>
+            <li>Daily spending insights</li>
 
-      </ul>
+            <li>Weekly financial summaries</li>
 
-    </div>
+            <li>Monthly spending analysis</li>
 
-  </section>
+            <li>Visual charts and statistics</li>
 
+          </ul>
 
-  <section class="section">
+        </div>
 
-    <div class="section-head">
+      </article>
 
-      <p class="eyebrow">
 
-        TECHNOLOGIES
+      <!-- FEATURE 04 -->
 
-      </p>
+      <article class="project-detail reverse">
 
-      <h2>
+        <div class="detail-image">
 
-        Built With
+          <img
+            src="assets/budgie4.png"
+            alt="BUDGIE lock screen widgets"
+            loading="lazy">
 
-      </h2>
+        </div>
 
-      <span>
+        <div>
 
-        01
+          <p class="eyebrow">
+            Feature 04
+          </p>
 
-      </span>
+          <h2>Finance at a glance.</h2>
 
-    </div>
+          <p>
+            Access important financial information
+            directly from the iPhone Lock Screen
+            without opening the application.
+          </p>
 
-    <div class="skills-grid">
+          <ul>
 
-      <span>SwiftUI</span>
+            <li>WidgetKit integration</li>
 
-      <span>SwiftData</span>
+            <li>Lock Screen widgets</li>
 
-      <span>WidgetKit</span>
+            <li>Two widget styles</li>
 
-      <span>App Intents</span>
+            <li>Quick access to financial information</li>
 
-      <span>Apple Shortcuts</span>
+          </ul>
 
-      <span>JSON</span>
+        </div>
 
-      <span>Git</span>
+      </article>
 
-      <span>Figma</span>
+    </section>
 
-    </div>
 
-  </section>
+    <!-- ==============================
+         TECHNOLOGIES
+    ================================= -->
 
+    <section class="section">
 
-  <footer class="footer">
+      <div class="section-head">
 
-    <h2>
+        <div>
 
-      Back to all projects
+          <p class="eyebrow">
+            03 / Technology
+          </p>
 
-    </h2>
+          <h2>Built with.</h2>
 
-    <a
-    href="index.html"
-    class="btn primary magnetic">
+        </div>
 
-    Home
+      </div>
 
-    </a>
+      <div class="skills-grid">
 
-  </footer>
 
-  <script src="app.js"></script>
+        <article class="panel">
+
+          <h3>App Development</h3>
+
+          <div class="tags">
+
+            <span>Swift</span>
+            <span>SwiftUI</span>
+            <span>SwiftData</span>
+
+          </div>
+
+        </article>
+
+
+        <article class="panel">
+
+          <h3>Apple Technologies</h3>
+
+          <div class="tags">
+
+            <span>WidgetKit</span>
+            <span>App Intents</span>
+            <span>Apple Shortcuts</span>
+
+          </div>
+
+        </article>
+
+
+        <article class="panel">
+
+          <h3>Data &amp; Automation</h3>
+
+          <div class="tags">
+
+            <span>JSON</span>
+            <span>SMS Parsing</span>
+            <span>Data Management</span>
+
+          </div>
+
+        </article>
+
+
+        <article class="panel">
+
+          <h3>Design &amp; Collaboration</h3>
+
+          <div class="tags">
+
+            <span>Figma</span>
+            <span>Git</span>
+            <span>GitHub</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==============================
+         NEXT PROJECT
+    ================================= -->
+
+    <footer class="footer">
+
+      <div class="footer-box">
+
+        <p class="eyebrow">
+          Up next / 02
+        </p>
+
+        <h2>Water &amp; Ice.</h2>
+
+        <p class="lead">
+          A multiplayer mobile game inspired
+          by a traditional Saudi childhood game.
+        </p>
+
+        <div class="footer-links">
+
+          <a class="btn primary" href="waterice.html">
+            Next project →
+          </a>
+
+          <a class="btn" href="index.html#projects">
+            All projects
+          </a>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+
+  </main>
 
 </body>
+
 </html>

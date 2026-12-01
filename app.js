@@ -1,123 +1,322 @@
-gsap.registerPlugin(ScrollTrigger);
 
-const lenis = new Lenis({
-  duration: 1.15,
-  smoothWheel: true
+// ==============================
+// 01. INITIALIZATION
+// ==============================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  initMobileMenu();
+  initProjectFilters();
+  initScrollAnimations();
+  initNavigation();
+  initBackToTop();
+
 });
 
-function raf(time) {
-  lenis.raf(time);
-  requestAnimationFrame(raf);
+
+// ==============================
+// 02. MOBILE MENU
+// ==============================
+
+function initMobileMenu() {
+
+  const menuButton = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".nav-links");
+
+  if (!menuButton || !navigation) return;
+
+  function closeMenu() {
+
+    navigation.classList.remove("open");
+
+    menuButton.setAttribute("aria-expanded", "false");
+
+    menuButton.textContent = "Menu";
+
+  }
+
+  menuButton.addEventListener("click", () => {
+
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+
+    menuButton.textContent = isOpen ? "Close" : "Menu";
+
+  });
+
+  navigation.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", closeMenu);
+
+  });
+
+  document.addEventListener("click", event => {
+
+    if (
+      !navigation.contains(event.target) &&
+      !menuButton.contains(event.target)
+    ) {
+
+      closeMenu();
+
+    }
+
+  });
+
+  document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+
+      closeMenu();
+
+    }
+
+  });
+
 }
 
-requestAnimationFrame(raf);
 
-const glow = document.querySelector(".cursor-glow");
+// ==============================
+// 03. PROJECT FILTERS
+// ==============================
 
-window.addEventListener("mousemove", (e) => {
-  gsap.to(glow, {
-    x: e.clientX - 160,
-    y: e.clientY - 160,
-    duration: 0.45,
-    ease: "power2.out"
+function initProjectFilters() {
+
+  const filters = document.querySelectorAll(".filter");
+
+  const projects = document.querySelectorAll(
+    ".project-card[data-category]"
+  );
+
+  if (!filters.length || !projects.length) return;
+
+  filters.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const selectedCategory = button.dataset.filter;
+
+      // Update active filter
+
+      filters.forEach(filter => {
+
+        filter.setAttribute(
+          "aria-pressed",
+          String(filter === button)
+        );
+
+      });
+
+      // Show matching projects
+
+      projects.forEach(project => {
+
+        const category = project.dataset.category;
+
+        const shouldShow =
+          selectedCategory === "all" ||
+          category === selectedCategory;
+
+        project.hidden = !shouldShow;
+
+        project.classList.remove("reveal");
+
+        if (shouldShow) {
+
+          requestAnimationFrame(() => {
+
+            if (!project.hidden) {
+
+              project.classList.add("reveal");
+
+            }
+
+          });
+
+        }
+
+      });
+
+    });
+
   });
-});
 
-gsap.from(".hero .eyebrow, .hero h1, .hero-text, .hero-buttons", {
-  y: 70,
-  opacity: 0,
-  filter: "blur(12px)",
-  duration: 1.1,
-  stagger: 0.12,
-  ease: "power4.out"
-});
+}
 
-gsap.from(".project-hero .big-icon, .project-hero .eyebrow, .project-hero h1, .project-hero p, .project-hero .hero-buttons", {
-  y: 70,
-  opacity: 0,
-  filter: "blur(12px)",
-  duration: 1.1,
-  stagger: 0.12,
-  ease: "power4.out"
-});
 
-gsap.utils.toArray(".section, .project-detail, .footer").forEach((section) => {
-  gsap.from(section, {
-    y: 80,
-    opacity: 0,
-    duration: 1,
-    ease: "power3.out",
-    scrollTrigger: {
-      trigger: section,
-      start: "top 82%"
+// ==============================
+// 04. SCROLL ANIMATIONS
+// ==============================
+
+function initScrollAnimations() {
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (reducedMotion) return;
+
+  const elements = document.querySelectorAll(
+    ".hero > div, .project-card, .panel, " +
+    ".section-head, .project-detail, .phone-shot, " +
+    ".footer-box"
+  );
+
+  if (!("IntersectionObserver" in window)) return;
+
+  const observer = new IntersectionObserver(
+
+    entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("reveal");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+
+    {
+      threshold: 0.12
     }
-  });
-});
 
-document.querySelectorAll(".tilt-card").forEach((card) => {
-  card.addEventListener("mousemove", (e) => {
-    const rect = card.getBoundingClientRect();
+  );
 
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
+  elements.forEach(element => {
 
-    gsap.to(card, {
-      rotationY: (x - rect.width / 2) / 24,
-      rotationX: -(y - rect.height / 2) / 24,
-      duration: 0.5,
-      ease: "power2.out"
-    });
+    observer.observe(element);
+
   });
 
-  card.addEventListener("mouseleave", () => {
-    gsap.to(card, {
-      rotationX: 0,
-      rotationY: 0,
-      duration: 0.5,
-      ease: "power2.out"
+}
+
+
+// ==============================
+// 05. SMOOTH NAVIGATION
+// ==============================
+
+function initNavigation() {
+
+  const links = document.querySelectorAll('a[href^="#"]');
+
+  links.forEach(link => {
+
+    link.addEventListener("click", event => {
+
+      const targetId = link.getAttribute("href");
+
+      if (!targetId || targetId === "#") return;
+
+      const target = document.getElementById(
+        targetId.substring(1)
+      );
+
+      if (!target) return;
+
+      event.preventDefault();
+
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      target.scrollIntoView({
+
+        behavior: reducedMotion ? "instant" : "smooth",
+
+        block: "start"
+
+      });
+
+      history.pushState(null, "", targetId);
+
     });
+
   });
-});
 
-document.querySelectorAll(".magnetic").forEach((button) => {
-  button.addEventListener("mousemove", (e) => {
-    const rect = button.getBoundingClientRect();
+}
 
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
 
-    gsap.to(button, {
-      x: (x - rect.width / 2) * 0.22,
-      y: (y - rect.height / 2) * 0.22,
-      duration: 0.35,
-      ease: "power2.out"
-    });
+// ==============================
+// 06. BACK TO TOP BUTTON
+// ==============================
+
+function initBackToTop() {
+
+  const button = document.createElement("button");
+
+  button.textContent = "↑";
+
+  button.setAttribute("aria-label", "Back to top");
+
+  button.title = "Back to top";
+
+  Object.assign(button.style, {
+
+    position: "fixed",
+
+    bottom: "24px",
+
+    right: "24px",
+
+    width: "46px",
+
+    height: "46px",
+
+    borderRadius: "50%",
+
+    border: "1px solid var(--line)",
+
+    background: "var(--paper)",
+
+    color: "var(--ink)",
+
+    fontSize: "22px",
+
+    boxShadow: "0 4px 18px rgba(0,0,0,0.08)",
+
+    zIndex: "90"
+
   });
 
-  button.addEventListener("mouseleave", () => {
-    gsap.to(button, {
-      x: 0,
-      y: 0,
-      duration: 0.4,
-      ease: "power2.out"
-    });
-  });
-});
+  button.hidden = true;
 
-ScrollTrigger.create({
-  start: "top -80",
-  onEnter: () => {
-    gsap.to(".navbar", {
-      scale: 0.96,
-      background: "rgba(13,17,23,0.9)",
-      duration: 0.4
-    });
-  },
-  onLeaveBack: () => {
-    gsap.to(".navbar", {
-      scale: 1,
-      background: "rgba(13,17,23,0.72)",
-      duration: 0.4
-    });
+  document.body.appendChild(button);
+
+  function updateButton() {
+
+    button.hidden = window.scrollY <= 500;
+
   }
-});
+
+  window.addEventListener("scroll", updateButton, {
+
+    passive: true
+
+  });
+
+  updateButton();
+
+  button.addEventListener("click", () => {
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+
+      top: 0,
+
+      behavior: reducedMotion ? "instant" : "smooth"
+
+    });
+
+  });
+
+}

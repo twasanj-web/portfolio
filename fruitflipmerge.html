@@ -1,174 +1,521 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
 
   <title>Fruit Flip Merge | Wasan Althagafi</title>
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js" defer></script>
+
 </head>
 
 <body>
 
-<nav class="navbar">
 
-    <a href="index.html" class="logo">
-        WASAN
-    </a>
+  <!-- ==============================
+       NAVIGATION
+  ================================= -->
 
-    <div class="nav-links">
-        <a href="index.html">← Back</a>
+  <nav class="navbar">
+
+    <div class="wrap nav-inner">
+
+      <a class="logo" href="index.html">
+        wasan<span class="accent">.</span>
+      </a>
+
+      <a class="text-link" href="index.html#projects">
+        ← Back to work
+      </a>
+
     </div>
 
-</nav>
+  </nav>
 
 
-<header class="project-hero">
+  <main class="wrap">
 
-    <div class="project-title">
+
+    <!-- ==============================
+         PROJECT HERO
+    ================================= -->
+
+    <header class="project-hero">
+
+      <p class="eyebrow">
+        04 / Unity 2D Game
+      </p>
+
+      <div class="project-title">
 
         <img
-            src="assets/fruitflip-cover.png"
-            alt="Fruit Flip Merge Icon"
-            class="project-app-icon">
+          class="project-app-icon"
+          src="assets/fruitflip-cover.png"
+          alt="Fruit Flip Merge game artwork">
 
-        <div>
+        <h1>
+          Fruit Flip Merge<span class="accent">.</span>
+        </h1>
 
-            <p class="eyebrow">
-                UNITY GAME
-            </p>
+      </div>
 
-            <h1>
-                Fruit Flip Merge
-            </h1>
+      <p class="lead">
+        A physics-based fruit merging game that
+        combines classic merge gameplay with a
+        unique one-time flip mechanic, adding
+        strategy and unexpected challenges
+        to the experience.
+      </p>
 
-        </div>
-
-    </div>
-
-
-    <p class="project-description">
-
-        A casual merge game developed with Unity, featuring a unique one-time
-        Flip mechanic that allows players to reverse the positions of all fruits
-        during gameplay, adding a strategic twist to the classic merge experience.
-
-    </p>
-
-
-    <div class="tags">
+      <div class="tags">
 
         <span>Unity</span>
         <span>C#</span>
         <span>2D Game</span>
         <span>Physics</span>
-        <span>Gameplay</span>
+        <span>Gameplay Programming</span>
 
-    </div>
+      </div>
 
-</header>
+      <div class="hero-buttons">
 
-
-
-<section class="section">
-
-    <div class="section-head">
-
-        <p class="eyebrow">
-            GAME OVERVIEW
-        </p>
-
-        <h2>
-            Features
-        </h2>
-
-    </div>
-
-    <div class="timeline">
-
-        <div>
-            <h3>Merge Gameplay</h3>
-            <p>
-                Drop fruits into the box and merge matching fruits to create
-                larger ones while earning points.
-            </p>
-        </div>
-
-        <div>
-            <h3>Flip Mechanic</h3>
-            <p>
-                Use the Flip button once per game to instantly reverse the
-                positions of every fruit, creating new merge opportunities.
-            </p>
-        </div>
-
-        <div>
-            <h3>Physics-Based Experience</h3>
-            <p>
-                Built with Unity 2D physics, giving every fruit realistic
-                movement and collisions for dynamic gameplay.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<section class="section">
-
-    <div class="section-head">
-
-        <p class="eyebrow">
-            GALLERY
-        </p>
-
-        <h2>
-            Game Screens
-        </h2>
-
-    </div>
-
-    <div class="mobile-gallery">
-
-        <div class="phone-shot">
-            <img src="assets/fruitflip1.png" alt="Home Screen">
-        </div>
-
-        <div class="phone-shot">
-            <img src="assets/fruitflip2.png" alt="Gameplay">
-        </div>
-
-        <div class="phone-shot">
-            <img src="assets/fruitflip3.png" alt="Gameplay Action">
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<footer class="footer">
-
-    <h2>
-        Built with Unity & C#
-    </h2>
-
-    <div class="footer-links">
-
-        <a href="index.html">
-            Back to Portfolio
+        <a class="btn primary" href="#features">
+          Explore gameplay ↓
         </a>
 
+        <a class="btn" href="#gallery">
+          Game screenshots ↗
+        </a>
+
+      </div>
+
+    </header>
+
+
+    <!-- ==============================
+         PROJECT COVER
+    ================================= -->
+
+    <div class="detail-image">
+
+      <img
+        src="assets/fruitflip-cover.png"
+        alt="Fruit Flip Merge game overview">
+
     </div>
 
-</footer>
+
+    <!-- ==============================
+         PROJECT OVERVIEW
+    ================================= -->
+
+    <section class="section about">
+
+      <div>
+
+        <p class="eyebrow">
+          01 / Overview
+        </p>
+
+        <h2>
+          Drop. Merge.<br>
+          <span class="accent">Flip.</span>
+        </h2>
+
+      </div>
+
+      <p>
+        Fruit Flip Merge is a 2D puzzle game
+        where players drop fruits, combine
+        matching ones and earn points.
+
+        The game introduces a unique flip
+        mechanic that reverses the positions
+        of all fruits, creating new opportunities
+        and unexpected gameplay situations.
+
+        Players must think strategically about
+        when to use their one-time flip.
+      </p>
+
+    </section>
+
+
+    <!-- ==============================
+         GAMEPLAY FEATURES
+    ================================= -->
+
+    <section class="section" id="features">
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            02 / Gameplay
+          </p>
+
+          <h2>Inside the game.</h2>
+
+        </div>
+
+      </div>
+
+
+      <!-- FEATURE 01 -->
+
+      <article class="project-detail">
+
+        <div class="detail-image">
+
+          <img
+            src="assets/fruitflip1.png"
+            alt="Fruit Flip Merge gameplay screenshot"
+            loading="lazy">
+
+        </div>
+
+        <div>
+
+          <p class="eyebrow">
+            Feature 01
+          </p>
+
+          <h2>Drop and merge.</h2>
+
+          <p>
+            Drop fruits into the game area
+            and combine matching fruits to
+            create larger ones and increase
+            your score.
+          </p>
+
+          <ul>
+
+            <li>Fruit dropping mechanics</li>
+
+            <li>Matching fruit detection</li>
+
+            <li>Fruit merging system</li>
+
+            <li>Score tracking</li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+
+      <!-- FEATURE 02 -->
+
+      <article class="project-detail reverse">
+
+        <div class="detail-image">
+
+          <img
+            src="assets/fruitflip2.png"
+            alt="Fruit Flip Merge flip mechanic"
+            loading="lazy">
+
+        </div>
+
+        <div>
+
+          <p class="eyebrow">
+            Feature 02
+          </p>
+
+          <h2>One flip changes everything.</h2>
+
+          <p>
+            The unique flip mechanic allows
+            players to reverse the positions
+            of all fruits in the game area.
+
+            Since the flip can only be used
+            once, choosing the right moment
+            becomes an important part of
+            the strategy.
+          </p>
+
+          <ul>
+
+            <li>One-time flip mechanic</li>
+
+            <li>Fruit position reversal</li>
+
+            <li>Strategic decision-making</li>
+
+            <li>New merging opportunities</li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+
+      <!-- FEATURE 03 -->
+
+      <article class="project-detail">
+
+        <div class="detail-image">
+
+          <img
+            src="assets/fruitflip3.png"
+            alt="Fruit Flip Merge physics-based gameplay"
+            loading="lazy">
+
+        </div>
+
+        <div>
+
+          <p class="eyebrow">
+            Feature 03
+          </p>
+
+          <h2>Powered by physics.</h2>
+
+          <p>
+            Unity's 2D physics system creates
+            dynamic interactions between fruits,
+            making their movement and collisions
+            an essential part of the gameplay.
+          </p>
+
+          <ul>
+
+            <li>Unity 2D Physics</li>
+
+            <li>Fruit collisions</li>
+
+            <li>Physics-based movement</li>
+
+            <li>Dynamic gameplay interactions</li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- ==============================
+         GAME GALLERY
+    ================================= -->
+
+    <section class="section" id="gallery">
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            03 / Game Gallery
+          </p>
+
+          <h2>A closer look.</h2>
+
+        </div>
+
+      </div>
+
+      <div class="mobile-gallery">
+
+
+        <div class="phone-shot">
+
+          <img
+            src="assets/fruitflip1.png"
+            alt="Fruit Flip Merge screenshot 1"
+            loading="lazy">
+
+        </div>
+
+
+        <div class="phone-shot">
+
+          <img
+            src="assets/fruitflip2.png"
+            alt="Fruit Flip Merge screenshot 2"
+            loading="lazy">
+
+        </div>
+
+
+        <div class="phone-shot">
+
+          <img
+            src="assets/fruitflip3.png"
+            alt="Fruit Flip Merge screenshot 3"
+            loading="lazy">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==============================
+         TECHNOLOGIES
+    ================================= -->
+
+    <section class="section">
+
+      <div class="section-head">
+
+        <div>
+
+          <p class="eyebrow">
+            04 / Technology
+          </p>
+
+          <h2>Built with.</h2>
+
+        </div>
+
+      </div>
+
+      <div class="skills-grid">
+
+
+        <!-- GAME DEVELOPMENT -->
+
+        <article class="panel">
+
+          <h3>Game Development</h3>
+
+          <div class="tags">
+
+            <span>Unity</span>
+            <span>C#</span>
+            <span>2D Game Development</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- GAMEPLAY PROGRAMMING -->
+
+        <article class="panel">
+
+          <h3>Gameplay Programming</h3>
+
+          <div class="tags">
+
+            <span>Merge System</span>
+            <span>Flip Mechanic</span>
+            <span>Score System</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- PHYSICS -->
+
+        <article class="panel">
+
+          <h3>Physics &amp; Interaction</h3>
+
+          <div class="tags">
+
+            <span>Unity 2D Physics</span>
+            <span>Collision Detection</span>
+            <span>Object Movement</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- GAME DESIGN -->
+
+        <article class="panel">
+
+          <h3>Game Design</h3>
+
+          <div class="tags">
+
+            <span>Puzzle Mechanics</span>
+            <span>Player Strategy</span>
+            <span>Game Interaction</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==============================
+         EXPLORE MORE PROJECTS
+    ================================= -->
+
+    <footer class="footer">
+
+      <div class="footer-box">
+
+        <p class="eyebrow">
+          Keep exploring
+        </p>
+
+        <h2>
+          More things I've built.
+        </h2>
+
+        <p class="lead">
+          Explore more of my applications,
+          games and creative programming projects.
+        </p>
+
+        <div class="footer-links">
+
+          <a class="btn primary"
+             href="index.html#projects">
+
+            All projects ↗
+
+          </a>
+
+          <a class="btn"
+             href="budgie.html">
+
+            Explore BUDGIE →
+
+          </a>
+
+          <a class="btn"
+             href="index.html#contact">
+
+            Get in touch
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+
+  </main>
 
 </body>
+
 </html>

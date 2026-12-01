@@ -1,299 +1,460 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
-<meta charset="UTF-8" />
+  <meta charset="UTF-8">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
 
-<title>Water & Ice | Wasan Portfolio</title>
+  <title>Water &amp; Ice | Wasan Althagafi</title>
 
-<link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="app.js" defer></script>
 
 </head>
 
 <body>
 
-<div class="cursor-glow"></div>
 
-<nav class="navbar">
+  <!-- ==============================
+       NAVIGATION
+  ================================= -->
 
-<a href="index.html" class="logo">
+  <nav class="navbar">
 
-← BACK
+    <div class="wrap nav-inner">
 
-</a>
+      <a class="logo" href="index.html">
+        wasan<span class="accent">.</span>
+      </a>
 
-</nav>
+      <a class="text-link" href="index.html#projects">
+        ← Back to work
+      </a>
 
+    </div>
 
-<header class="project-hero">
+  </nav>
 
-<img
-src="assets/waterice-icon.png"
-alt="Water & Ice Icon"
-class="big-icon">
 
-<p class="eyebrow">
+  <main class="wrap">
 
-UNITY GAME · ONLINE MULTIPLAYER
 
-</p>
+    <!-- ==============================
+         PROJECT HERO
+    ================================= -->
 
-<h1>
+    <header class="project-hero">
 
-Water & Ice
+      <p class="eyebrow">
+        02 / Multiplayer Mobile Game
+      </p>
 
-</h1>
+      <div class="project-title">
 
-<p>
+        <img
+          class="project-app-icon"
+          src="assets/waterice-icon.png"
+          alt="Water and Ice game icon">
 
-An online multiplayer mobile game inspired by the traditional Saudi game
-"موية وثلج", built using Unity Netcode, Relay Services,
-and Lobby Services.
+        <h1>
+          Water &amp; Ice<span class="accent">.</span>
+        </h1>
 
-</p>
+      </div>
 
-<div class="hero-buttons">
+      <p class="lead">
+        An online multiplayer mobile game inspired
+        by the traditional Saudi childhood game,
+        bringing nostalgic memories into a modern
+        interactive gaming experience.
+      </p>
 
-<a
-class="btn primary magnetic"
-href="https://apps.apple.com/sa/app/%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%88%D9%8A%D8%A9-%D9%88%D8%AB%D9%84%D8%AC/id6776682381"
-target="_blank">
+      <div class="tags">
 
-App Store
+        <span>Unity</span>
+        <span>C#</span>
+        <span>Multiplayer</span>
+        <span>Netcode</span>
+        <span>Relay</span>
+        <span>Lobby</span>
 
-</a>
+      </div>
 
-<a
-class="btn secondary magnetic"
-href="https://github.com/twasanj-web/WaterAndIceOnline"
-target="_blank">
+      <div class="hero-buttons">
 
-GitHub
+        <a
+          class="btn primary"
+          href="https://apps.apple.com/sa/app/%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%88%D9%8A%D8%A9-%D9%88%D8%AB%D9%84%D8%AC/id6776682381"
+          target="_blank"
+          rel="noopener noreferrer">
 
-</a>
+          App Store ↗
 
-</div>
+        </a>
 
-</header>
+        <a
+          class="btn"
+          href="https://github.com/twasanj-web/WaterAndIceOnline"
+          target="_blank"
+          rel="noopener noreferrer">
 
+          GitHub ↗
 
-<section class="project-detail">
+        </a>
 
-<img
-src="assets/waterice1.png"
-alt="Play Together">
+      </div>
 
-<div>
+    </header>
 
-<p class="eyebrow">
 
-FEATURE 01
+    <!-- ==============================
+         PROJECT COVER
+    ================================= -->
 
-</p>
+    <div class="detail-image">
 
-<h2>
+      <img
+        src="assets/waterice-cover.jpg"
+        alt="Water and Ice game overview">
 
-Play Together
+    </div>
 
-</h2>
 
-<p>
+    <!-- ==============================
+         PROJECT OVERVIEW
+    ================================= -->
 
-Players can create rooms,
-invite friends,
-choose match duration,
-and play online with up to 9 players.
+    <section class="section about">
 
-</p>
+      <div>
 
-<ul>
+        <p class="eyebrow">
+          01 / Overview
+        </p>
 
-<li>Room creation</li>
+        <h2>
+          Childhood memories.<br>
+          <span class="accent">Reimagined.</span>
+        </h2>
 
-<li>Join by code</li>
+      </div>
 
-<li>3, 6, or 9 players</li>
+      <p>
+        Water &amp; Ice is a digital adaptation of
+        the traditional Saudi game موية وثلج.
 
-<li>Custom match duration</li>
+        The game brings players together through
+        real-time multiplayer gameplay, combining
+        teamwork, competition and strategy while
+        preserving the spirit of the original
+        childhood experience.
+      </p>
 
-</ul>
+    </section>
 
-</div>
 
-</section>
+    <!-- ==============================
+         GAMEPLAY FEATURES
+    ================================= -->
 
+    <section class="section">
 
+      <div class="section-head">
 
-<section class="project-detail reverse">
+        <div>
 
-<img
-src="assets/waterice2.png"
-alt="Become Ice">
+          <p class="eyebrow">
+            02 / Gameplay
+          </p>
 
-<div>
+          <h2>Inside the game.</h2>
 
-<p class="eyebrow">
+        </div>
 
-FEATURE 02
+      </div>
 
-</p>
 
-<h2>
+      <!-- FEATURE 01 -->
 
-Become Ice
+      <article class="project-detail">
 
-</h2>
+        <div class="detail-image">
 
-<p>
+          <img
+            src="assets/waterice1.png"
+            alt="Water and Ice multiplayer lobby"
+            loading="lazy">
 
-Ice players chase Water players
-and freeze them before time runs out.
+        </div>
 
-</p>
+        <div>
 
-<ul>
+          <p class="eyebrow">
+            Feature 01
+          </p>
 
-<li>Freeze ability</li>
+          <h2>Play together.</h2>
 
-<li>Role reveal system</li>
+          <p>
+            Create a private room, invite friends
+            using a room code and customize the
+            match before starting the game.
+          </p>
 
-<li>Real-time synchronization</li>
+          <ul>
 
-<li>Multiplayer gameplay</li>
+            <li>Online multiplayer rooms</li>
 
-</ul>
+            <li>Room creation and joining</li>
 
-</div>
+            <li>Private room codes</li>
 
-</section>
+            <li>Support for 3, 6 or 9 players</li>
 
+            <li>Custom match duration</li>
 
+          </ul>
 
-<section class="project-detail">
+        </div>
 
-<img
-src="assets/waterice-3.png"
-alt="Become Water">
+      </article>
 
-<div>
 
-<p class="eyebrow">
+      <!-- FEATURE 02 -->
 
-FEATURE 03
+      <article class="project-detail reverse">
 
-</p>
+        <div class="detail-image">
 
-<h2>
+          <img
+            src="assets/waterice2.png"
+            alt="Ice team gameplay"
+            loading="lazy">
 
-Become Water
+        </div>
 
-</h2>
+        <div>
 
-<p>
+          <p class="eyebrow">
+            Feature 02
+          </p>
 
-Water players cooperate together
-to rescue frozen teammates and
-survive until the timer ends.
+          <h2>Become Ice.</h2>
 
-</p>
+          <p>
+            Play as the Ice team and try to freeze
+            the opposing players before the match
+            ends. Timing and strategy are essential
+            to winning.
+          </p>
 
-<ul>
+          <ul>
 
-<li>Unfreeze mechanic</li>
+            <li>Player freezing mechanics</li>
 
-<li>Cooperative gameplay</li>
+            <li>Player role reveal</li>
 
-<li>Team strategy</li>
+            <li>Real-time player synchronization</li>
 
-<li>Winning conditions</li>
+            <li>Competitive multiplayer gameplay</li>
 
-</ul>
+          </ul>
 
-</div>
+        </div>
 
-</section>
+      </article>
 
 
+      <!-- FEATURE 03 -->
 
-<section class="section">
+      <article class="project-detail">
 
-<div class="section-head">
+        <div class="detail-image">
 
-<p class="eyebrow">
+          <img
+            src="assets/waterice-3.png"
+            alt="Water team gameplay"
+            loading="lazy">
 
-TECHNOLOGIES
+        </div>
 
-</p>
+        <div>
 
-<h2>
+          <p class="eyebrow">
+            Feature 03
+          </p>
 
-Built With
+          <h2>Become Water.</h2>
 
-</h2>
+          <p>
+            Work together with teammates to rescue
+            frozen players, avoid the Ice team and
+            survive until the end of the match.
+          </p>
 
-<span>
+          <ul>
 
-02
+            <li>Player unfreezing mechanics</li>
 
-</span>
+            <li>Cooperative gameplay</li>
 
-</div>
+            <li>Team-based strategy</li>
 
+            <li>Match winning conditions</li>
 
-<div class="skills-grid">
+          </ul>
 
-<span>Unity</span>
+        </div>
 
-<span>C#</span>
+      </article>
 
-<span>Netcode</span>
+    </section>
 
-<span>Relay Services</span>
 
-<span>Lobby Services</span>
+    <!-- ==============================
+         TECHNOLOGIES
+    ================================= -->
 
-<span>UGUI</span>
+    <section class="section">
 
-<span>Multiplayer Systems</span>
+      <div class="section-head">
 
-<span>Gameplay Programming</span>
+        <div>
 
-</div>
+          <p class="eyebrow">
+            03 / Technology
+          </p>
 
-</section>
+          <h2>Built with.</h2>
 
+        </div>
 
+      </div>
 
-<footer class="footer">
+      <div class="skills-grid">
 
-<h2>
 
-Back to all projects
+        <!-- GAME DEVELOPMENT -->
 
-</h2>
+        <article class="panel">
 
-<a
-href="index.html"
-class="btn primary magnetic">
+          <h3>Game Development</h3>
 
-Home
+          <div class="tags">
 
-</a>
+            <span>Unity</span>
+            <span>C#</span>
+            <span>Gameplay Programming</span>
 
-</footer>
+          </div>
 
+        </article>
 
-<script src="app.js"></script>
+
+        <!-- MULTIPLAYER SYSTEMS -->
+
+        <article class="panel">
+
+          <h3>Multiplayer Systems</h3>
+
+          <div class="tags">
+
+            <span>Netcode for GameObjects</span>
+            <span>Player Synchronization</span>
+            <span>Multiplayer Systems</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- UNITY SERVICES -->
+
+        <article class="panel">
+
+          <h3>Unity Gaming Services</h3>
+
+          <div class="tags">
+
+            <span>Unity Relay</span>
+            <span>Unity Lobby</span>
+            <span>Room Management</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- GAME INTERFACE -->
+
+        <article class="panel">
+
+          <h3>Game Interface</h3>
+
+          <div class="tags">
+
+            <span>Unity UI</span>
+            <span>UGUI</span>
+            <span>Interactive Menus</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==============================
+         NEXT PROJECT
+    ================================= -->
+
+    <footer class="footer">
+
+      <div class="footer-box">
+
+        <p class="eyebrow">
+          Up next / 03
+        </p>
+
+        <h2>Task Monster.</h2>
+
+        <p class="lead">
+          A gamified productivity application
+          that makes completing daily tasks
+          more engaging and rewarding.
+        </p>
+
+        <div class="footer-links">
+
+          <a class="btn primary"
+             href="taskmonster.html">
+
+            Next project →
+
+          </a>
+
+          <a class="btn"
+             href="index.html#projects">
+
+            All projects
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+
+  </main>
 
 </body>
 
